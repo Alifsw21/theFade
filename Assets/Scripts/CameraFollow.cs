@@ -14,10 +14,10 @@ public class CameraFollow : MonoBehaviour
             -10f
         );
 
-        transform.position = Vector3.Slerp(
+        transform.position = Vector3.Lerp(
             transform.position,
             newPos,
-            FollowSpeed * Time.deltaTime
+            1f - Mathf.Exp(-FollowSpeed * Time.deltaTime)
         );
     }
 }

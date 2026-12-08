@@ -5,6 +5,18 @@ TextureImporter:
   - first:
       213: 3307199978397416168
     second: Sprite UI Fantasi Gelap dengan Kristal Ungu_0
+  - first:
+      213: -3807669773148125623
+    second: Sprite UI Fantasi Gelap dengan Kristal Ungu_1
+  - first:
+      213: 3024137074636942605
+    second: Sprite UI Fantasi Gelap dengan Kristal Ungu_2
+  - first:
+      213: 843763512170134277
+    second: Sprite UI Fantasi Gelap dengan Kristal Ungu_3
+  - first:
+      213: -154290702556165183
+    second: Sprite UI Fantasi Gelap dengan Kristal Ungu_4
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -77,7 +89,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -105,10 +117,10 @@ TextureImporter:
       name: Sprite UI Fantasi Gelap dengan Kristal Ungu_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1536
-        height: 1024
+        x: 250
+        y: 622
+        width: 1042
+        height: 384
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -119,6 +131,94 @@ TextureImporter:
       bones: []
       spriteID: 8eabe89abd885ed20800000000000000
       internalID: 3307199978397416168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite UI Fantasi Gelap dengan Kristal Ungu_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 354
+        width: 502
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9468385e380782bc0800000000000000
+      internalID: -3807669773148125623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite UI Fantasi Gelap dengan Kristal Ungu_2
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 370
+        width: 832
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0de2d595a4e7f920800000000000000
+      internalID: 3024137074636942605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite UI Fantasi Gelap dengan Kristal Ungu_3
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 64
+        width: 748
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b3651a176a5bb00800000000000000
+      internalID: 843763512170134277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite UI Fantasi Gelap dengan Kristal Ungu_4
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 64
+        width: 466
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb8ef96c69dbddf0800000000000000
+      internalID: -154290702556165183
       vertices: []
       indices: 
       edges: []
@@ -138,6 +238,10 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Sprite UI Fantasi Gelap dengan Kristal Ungu_0: 3307199978397416168
+      Sprite UI Fantasi Gelap dengan Kristal Ungu_1: -3807669773148125623
+      Sprite UI Fantasi Gelap dengan Kristal Ungu_2: 3024137074636942605
+      Sprite UI Fantasi Gelap dengan Kristal Ungu_3: 843763512170134277
+      Sprite UI Fantasi Gelap dengan Kristal Ungu_4: -154290702556165183
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

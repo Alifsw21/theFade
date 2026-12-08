@@ -1157,6 +1157,446 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Vale_BibirKiri
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 339
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f50c6ce3df524275a8530a58316a5123
+      internalID: 7365100000000000000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_BibirKanan
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 339
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e819f6e297364cd78ad6c75e9e47f9ea
+      internalID: 7365100000000000001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Rumput1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 324
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3f9e14b34b42e196ed8b927933fd94
+      internalID: 7365100000000000002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Rumput2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 324
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d9247e92884c849ffb6af73dec8e94
+      internalID: 7365100000000000003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Rumput3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 324
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88cce4323e1740d4b4c87c04ab1e15e7
+      internalID: 7365100000000000004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Rumput4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 324
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f80ba8dc5640fb9708d4f869d9bd15
+      internalID: 7365100000000000005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Rumput5
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 324
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1535d8991a564baab8f7844865400c89
+      internalID: 7365100000000000006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Rumput6
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 324
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38202d8c0f064b72988512be622e2bd4
+      internalID: 7365100000000000007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Batu1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 324
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc26a6248784a409a48f58af8e7e9ab
+      internalID: 7365100000000000008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Batu2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 324
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd37673362d462194dfeace240785f0
+      internalID: 7365100000000000009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Batu3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 324
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cf6760ff61481b8a60854fec761bac
+      internalID: 7365100000000000010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Batu4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 324
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12c394721a84b40ae26e7b8e02fa390
+      internalID: 7365100000000000011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Batu5
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 324
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884fe324c52a4e5a9176dbc936b98855
+      internalID: 7365100000000000012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Batu6
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 324
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e223a6d04774d57b2966b53c4b42ed6
+      internalID: 7365100000000000013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Dasar0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 65
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce36e05a59af49f3841919703f14d82c
+      internalID: 7365100000000000014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Dasar1
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 65
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf170d637688447f9b366179aee84502
+      internalID: 7365100000000000015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Dasar2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 65
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c8246b92924e26919c995df73d89c1
+      internalID: 7365100000000000016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Dasar3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 65
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e82c075c2f540e0bda25ecea155e181
+      internalID: 7365100000000000017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Dasar4
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 65
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749c8dbde020486393ef18bf5ebd0d9e
+      internalID: 7365100000000000018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vale_Dasar5
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 65
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6b247243b240c28f65c1161af584c7
+      internalID: 7365100000000000019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1173,6 +1613,26 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      Vale_BibirKiri: 7365100000000000000
+      Vale_BibirKanan: 7365100000000000001
+      Vale_Rumput1: 7365100000000000002
+      Vale_Rumput2: 7365100000000000003
+      Vale_Rumput3: 7365100000000000004
+      Vale_Rumput4: 7365100000000000005
+      Vale_Rumput5: 7365100000000000006
+      Vale_Rumput6: 7365100000000000007
+      Vale_Batu1: 7365100000000000008
+      Vale_Batu2: 7365100000000000009
+      Vale_Batu3: 7365100000000000010
+      Vale_Batu4: 7365100000000000011
+      Vale_Batu5: 7365100000000000012
+      Vale_Batu6: 7365100000000000013
+      Vale_Dasar0: 7365100000000000014
+      Vale_Dasar1: 7365100000000000015
+      Vale_Dasar2: 7365100000000000016
+      Vale_Dasar3: 7365100000000000017
+      Vale_Dasar4: 7365100000000000018
+      Vale_Dasar5: 7365100000000000019
       Corrupted_Tiles_64x64_Tight_0: 7328956474367894939
       Corrupted_Tiles_64x64_Tight_1: 722148350
       Corrupted_Tiles_64x64_Tight_10: 305586066
