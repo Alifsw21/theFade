@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 203c92c0cd4d21e4db1acf7a83d861da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -111383819902138230
+    second: Lembar Sprite UI Kristal Fantasi Gelap_0
+  - first:
+      213: 2211207186425673702
+    second: Lembar Sprite UI Kristal Fantasi Gelap_1
+  - first:
+      213: 1107743047144666156
+    second: Lembar Sprite UI Kristal Fantasi Gelap_2
+  - first:
+      213: -3418777510828307523
+    second: Lembar Sprite UI Kristal Fantasi Gelap_3
+  - first:
+      213: 4332187339272027529
+    second: Lembar Sprite UI Kristal Fantasi Gelap_4
+  - first:
+      213: -7381114545568431555
+    second: Lembar Sprite UI Kristal Fantasi Gelap_5
+  - first:
+      213: -6485842750875387087
+    second: Lembar Sprite UI Kristal Fantasi Gelap_6
+  - first:
+      213: 8774202804293122615
+    second: Lembar Sprite UI Kristal Fantasi Gelap_7
+  - first:
+      213: 1203673296712238014
+    second: Lembar Sprite UI Kristal Fantasi Gelap_8
+  - first:
+      213: 4472318560874778577
+    second: Lembar Sprite UI Kristal Fantasi Gelap_9
+  - first:
+      213: -548782602404289738
+    second: Lembar Sprite UI Kristal Fantasi Gelap_10
+  - first:
+      213: 8920155039815884704
+    second: Lembar Sprite UI Kristal Fantasi Gelap_11
+  - first:
+      213: 3757326958880049977
+    second: Lembar Sprite UI Kristal Fantasi Gelap_12
+  - first:
+      213: 1837120663651982044
+    second: Lembar Sprite UI Kristal Fantasi Gelap_13
+  - first:
+      213: 1052433108006788570
+    second: Lembar Sprite UI Kristal Fantasi Gelap_14
+  - first:
+      213: -9111142230024010296
+    second: Lembar Sprite UI Kristal Fantasi Gelap_15
+  - first:
+      213: 4121691940096606773
+    second: Lembar Sprite UI Kristal Fantasi Gelap_16
+  - first:
+      213: 4483324745333721537
+    second: Lembar Sprite UI Kristal Fantasi Gelap_17
+  - first:
+      213: -9096242593864156835
+    second: Lembar Sprite UI Kristal Fantasi Gelap_18
+  - first:
+      213: -6065761076675829992
+    second: Lembar Sprite UI Kristal Fantasi Gelap_19
+  - first:
+      213: -7125706815055083918
+    second: Lembar Sprite UI Kristal Fantasi Gelap_20
+  - first:
+      213: -5908246516678290734
+    second: Lembar Sprite UI Kristal Fantasi Gelap_21
+  - first:
+      213: -3768617208795833186
+    second: Lembar Sprite UI Kristal Fantasi Gelap_22
+  - first:
+      213: 2967506124027864288
+    second: Lembar Sprite UI Kristal Fantasi Gelap_23
+  - first:
+      213: -5591441222020297004
+    second: Lembar Sprite UI Kristal Fantasi Gelap_24
+  - first:
+      213: 2299438960251352515
+    second: Lembar Sprite UI Kristal Fantasi Gelap_25
+  - first:
+      213: -3322467000971995180
+    second: Lembar Sprite UI Kristal Fantasi Gelap_26
+  - first:
+      213: -4715026157910224323
+    second: Lembar Sprite UI Kristal Fantasi Gelap_27
+  - first:
+      213: 2999349523732843297
+    second: Lembar Sprite UI Kristal Fantasi Gelap_28
+  - first:
+      213: 1379561264769958611
+    second: Lembar Sprite UI Kristal Fantasi Gelap_29
+  - first:
+      213: -2988152264614810948
+    second: Lembar Sprite UI Kristal Fantasi Gelap_30
+  - first:
+      213: 1859839134302398278
+    second: Lembar Sprite UI Kristal Fantasi Gelap_31
+  - first:
+      213: -4013463983751667003
+    second: Lembar Sprite UI Kristal Fantasi Gelap_32
+  - first:
+      213: 141758056399866516
+    second: Lembar Sprite UI Kristal Fantasi Gelap_33
+  - first:
+      213: 6345437664480100781
+    second: Lembar Sprite UI Kristal Fantasi Gelap_34
+  - first:
+      213: -4591388101305111522
+    second: Lembar Sprite UI Kristal Fantasi Gelap_35
+  - first:
+      213: 1589099618675632905
+    second: Lembar Sprite UI Kristal Fantasi Gelap_36
+  - first:
+      213: -6105360170262711286
+    second: Lembar Sprite UI Kristal Fantasi Gelap_37
+  - first:
+      213: -6373527317398673553
+    second: Lembar Sprite UI Kristal Fantasi Gelap_38
+  - first:
+      213: 5158381997630247193
+    second: Lembar Sprite UI Kristal Fantasi Gelap_39
+  - first:
+      213: -89387170718964674
+    second: Lembar Sprite UI Kristal Fantasi Gelap_40
+  - first:
+      213: 3857781966853529740
+    second: Lembar Sprite UI Kristal Fantasi Gelap_41
+  - first:
+      213: -4127745922166710442
+    second: Lembar Sprite UI Kristal Fantasi Gelap_42
+  - first:
+      213: 3267373078789692526
+    second: Lembar Sprite UI Kristal Fantasi Gelap_43
+  - first:
+      213: 5424311780690866872
+    second: Lembar Sprite UI Kristal Fantasi Gelap_44
+  - first:
+      213: 856303458441914647
+    second: Lembar Sprite UI Kristal Fantasi Gelap_45
+  - first:
+      213: 4364702832900826486
+    second: Lembar Sprite UI Kristal Fantasi Gelap_46
+  - first:
+      213: 7881189500296327607
+    second: Lembar Sprite UI Kristal Fantasi Gelap_47
+  - first:
+      213: 6190112050328672638
+    second: Lembar Sprite UI Kristal Fantasi Gelap_48
+  - first:
+      213: 7067966534197356174
+    second: Lembar Sprite UI Kristal Fantasi Gelap_49
+  - first:
+      213: 1246840126210316881
+    second: Lembar Sprite UI Kristal Fantasi Gelap_50
+  - first:
+      213: 3502648319030638460
+    second: Lembar Sprite UI Kristal Fantasi Gelap_51
+  - first:
+      213: -5638719292529397387
+    second: Lembar Sprite UI Kristal Fantasi Gelap_52
+  - first:
+      213: 4514222482856853075
+    second: Lembar Sprite UI Kristal Fantasi Gelap_53
+  - first:
+      213: 3108730004505218185
+    second: Lembar Sprite UI Kristal Fantasi Gelap_54
+  - first:
+      213: -5358773495318044956
+    second: Lembar Sprite UI Kristal Fantasi Gelap_55
+  - first:
+      213: 357744665430542667
+    second: Lembar Sprite UI Kristal Fantasi Gelap_56
+  - first:
+      213: 6887246280326099984
+    second: Lembar Sprite UI Kristal Fantasi Gelap_57
+  - first:
+      213: 3168058914608075834
+    second: Lembar Sprite UI Kristal Fantasi Gelap_58
+  - first:
+      213: 759160818057855989
+    second: Lembar Sprite UI Kristal Fantasi Gelap_59
+  - first:
+      213: -5519350474698261307
+    second: Lembar Sprite UI Kristal Fantasi Gelap_60
+  - first:
+      213: -7958894324563486979
+    second: Lembar Sprite UI Kristal Fantasi Gelap_61
+  - first:
+      213: 1239815696188327079
+    second: Lembar Sprite UI Kristal Fantasi Gelap_62
+  - first:
+      213: 8629442821720592165
+    second: Lembar Sprite UI Kristal Fantasi Gelap_63
+  - first:
+      213: 4266512773914291880
+    second: Lembar Sprite UI Kristal Fantasi Gelap_64
+  - first:
+      213: 4193935005983038360
+    second: Lembar Sprite UI Kristal Fantasi Gelap_65
+  - first:
+      213: 3354735030765867133
+    second: Lembar Sprite UI Kristal Fantasi Gelap_66
+  - first:
+      213: 7345503782992522998
+    second: Lembar Sprite UI Kristal Fantasi Gelap_67
+  - first:
+      213: -3242997869358386993
+    second: Lembar Sprite UI Kristal Fantasi Gelap_68
+  - first:
+      213: -6570738064439315290
+    second: Lembar Sprite UI Kristal Fantasi Gelap_69
+  - first:
+      213: -9188226287333201213
+    second: Lembar Sprite UI Kristal Fantasi Gelap_70
+  - first:
+      213: -7013135021832300803
+    second: Lembar Sprite UI Kristal Fantasi Gelap_71
+  - first:
+      213: 4172152723080302349
+    second: Lembar Sprite UI Kristal Fantasi Gelap_72
+  - first:
+      213: -5300005869418640337
+    second: Lembar Sprite UI Kristal Fantasi Gelap_73
+  - first:
+      213: -3531580858047415592
+    second: Lembar Sprite UI Kristal Fantasi Gelap_74
+  - first:
+      213: -6531704260631927620
+    second: Lembar Sprite UI Kristal Fantasi Gelap_75
+  - first:
+      213: 5163998975734305476
+    second: Lembar Sprite UI Kristal Fantasi Gelap_76
+  - first:
+      213: 6584640501465988497
+    second: Lembar Sprite UI Kristal Fantasi Gelap_77
+  - first:
+      213: 3258113384344916322
+    second: Lembar Sprite UI Kristal Fantasi Gelap_78
+  - first:
+      213: 4967450099908876524
+    second: Lembar Sprite UI Kristal Fantasi Gelap_79
+  - first:
+      213: 6572713799280786701
+    second: Lembar Sprite UI Kristal Fantasi Gelap_80
+  - first:
+      213: -8963641664598149172
+    second: Lembar Sprite UI Kristal Fantasi Gelap_81
+  - first:
+      213: 3977412670062755876
+    second: Lembar Sprite UI Kristal Fantasi Gelap_82
+  - first:
+      213: -7433590255066804916
+    second: Lembar Sprite UI Kristal Fantasi Gelap_83
+  - first:
+      213: 3306495075567171049
+    second: Lembar Sprite UI Kristal Fantasi Gelap_84
+  - first:
+      213: -4335238368606338420
+    second: Lembar Sprite UI Kristal Fantasi Gelap_85
+  - first:
+      213: 8085466714395918821
+    second: Lembar Sprite UI Kristal Fantasi Gelap_86
+  - first:
+      213: -817097873647512880
+    second: Lembar Sprite UI Kristal Fantasi Gelap_87
+  - first:
+      213: 6304621477506898678
+    second: Lembar Sprite UI Kristal Fantasi Gelap_88
+  - first:
+      213: -1143618048209375431
+    second: Lembar Sprite UI Kristal Fantasi Gelap_89
+  - first:
+      213: 7930557736083829350
+    second: Lembar Sprite UI Kristal Fantasi Gelap_90
+  - first:
+      213: -7225748322779997171
+    second: Lembar Sprite UI Kristal Fantasi Gelap_91
+  - first:
+      213: 1195814699451967646
+    second: Lembar Sprite UI Kristal Fantasi Gelap_92
+  - first:
+      213: 8644774797761103762
+    second: Lembar Sprite UI Kristal Fantasi Gelap_93
+  - first:
+      213: -1702590745825998319
+    second: Lembar Sprite UI Kristal Fantasi Gelap_94
+  - first:
+      213: 8674568827774933350
+    second: Lembar Sprite UI Kristal Fantasi Gelap_95
+  - first:
+      213: -6226058178539597659
+    second: Lembar Sprite UI Kristal Fantasi Gelap_96
+  - first:
+      213: -8629552762470252254
+    second: Lembar Sprite UI Kristal Fantasi Gelap_97
+  - first:
+      213: -5830310837485322831
+    second: Lembar Sprite UI Kristal Fantasi Gelap_98
+  - first:
+      213: -7450960777575412881
+    second: Lembar Sprite UI Kristal Fantasi Gelap_99
+  - first:
+      213: -93748633054663364
+    second: Lembar Sprite UI Kristal Fantasi Gelap_100
+  - first:
+      213: -6604308290811153265
+    second: Lembar Sprite UI Kristal Fantasi Gelap_101
+  - first:
+      213: -8761249339104890748
+    second: Lembar Sprite UI Kristal Fantasi Gelap_102
+  - first:
+      213: 1087893163647345702
+    second: Lembar Sprite UI Kristal Fantasi Gelap_103
+  - first:
+      213: -915074498638280026
+    second: Lembar Sprite UI Kristal Fantasi Gelap_104
+  - first:
+      213: 2383639528098806615
+    second: Lembar Sprite UI Kristal Fantasi Gelap_105
+  - first:
+      213: 3707784934823450868
+    second: Lembar Sprite UI Kristal Fantasi Gelap_106
+  - first:
+      213: 3335186837784475146
+    second: Lembar Sprite UI Kristal Fantasi Gelap_107
+  - first:
+      213: -274702590880921170
+    second: Lembar Sprite UI Kristal Fantasi Gelap_108
+  - first:
+      213: -8980669930346494338
+    second: Lembar Sprite UI Kristal Fantasi Gelap_109
+  - first:
+      213: 259037552131997813
+    second: Lembar Sprite UI Kristal Fantasi Gelap_110
+  - first:
+      213: -8110024354811841157
+    second: Lembar Sprite UI Kristal Fantasi Gelap_111
+  - first:
+      213: 3709430725829048384
+    second: Lembar Sprite UI Kristal Fantasi Gelap_112
+  - first:
+      213: -8047007568390736625
+    second: Lembar Sprite UI Kristal Fantasi Gelap_113
+  - first:
+      213: 3781026561704590883
+    second: Lembar Sprite UI Kristal Fantasi Gelap_114
+  - first:
+      213: -8941287911582566796
+    second: Lembar Sprite UI Kristal Fantasi Gelap_115
+  - first:
+      213: -8431403175175906507
+    second: Lembar Sprite UI Kristal Fantasi Gelap_116
+  - first:
+      213: 7069089156578880109
+    second: Lembar Sprite UI Kristal Fantasi Gelap_117
+  - first:
+      213: 4513291820827115845
+    second: Lembar Sprite UI Kristal Fantasi Gelap_118
+  - first:
+      213: -5904112258300831285
+    second: Lembar Sprite UI Kristal Fantasi Gelap_119
+  - first:
+      213: 4844511097117118145
+    second: Lembar Sprite UI Kristal Fantasi Gelap_120
+  - first:
+      213: -2013601424723456896
+    second: Lembar Sprite UI Kristal Fantasi Gelap_121
+  - first:
+      213: -9159433542966351403
+    second: Lembar Sprite UI Kristal Fantasi Gelap_122
+  - first:
+      213: 3530711210493488661
+    second: Lembar Sprite UI Kristal Fantasi Gelap_123
+  - first:
+      213: -721518969970440097
+    second: Lembar Sprite UI Kristal Fantasi Gelap_124
+  - first:
+      213: 6661601621560839585
+    second: Lembar Sprite UI Kristal Fantasi Gelap_125
+  - first:
+      213: 5723031323861866562
+    second: Lembar Sprite UI Kristal Fantasi Gelap_126
+  - first:
+      213: 1760740509285300793
+    second: Lembar Sprite UI Kristal Fantasi Gelap_127
+  - first:
+      213: 3395457286885965924
+    second: Lembar Sprite UI Kristal Fantasi Gelap_128
+  - first:
+      213: 3016665426587122199
+    second: Lembar Sprite UI Kristal Fantasi Gelap_129
+  - first:
+      213: 662085412856464324
+    second: Lembar Sprite UI Kristal Fantasi Gelap_130
+  - first:
+      213: 7198620556539726021
+    second: Lembar Sprite UI Kristal Fantasi Gelap_131
+  - first:
+      213: 5925672869225551087
+    second: Lembar Sprite UI Kristal Fantasi Gelap_132
+  - first:
+      213: 6264567793191305598
+    second: Lembar Sprite UI Kristal Fantasi Gelap_133
+  - first:
+      213: 3045142836448008712
+    second: Lembar Sprite UI Kristal Fantasi Gelap_134
+  - first:
+      213: -7833483966344120628
+    second: Lembar Sprite UI Kristal Fantasi Gelap_135
+  - first:
+      213: -2623661321979110595
+    second: Lembar Sprite UI Kristal Fantasi Gelap_136
+  - first:
+      213: -9016039394525171842
+    second: Lembar Sprite UI Kristal Fantasi Gelap_137
+  - first:
+      213: 4035594988552495176
+    second: Lembar Sprite UI Kristal Fantasi Gelap_138
+  - first:
+      213: 1507628289311982964
+    second: Lembar Sprite UI Kristal Fantasi Gelap_139
+  - first:
+      213: 5595048756386168363
+    second: Lembar Sprite UI Kristal Fantasi Gelap_140
+  - first:
+      213: 1929535170096729044
+    second: Lembar Sprite UI Kristal Fantasi Gelap_141
+  - first:
+      213: -7673919626253867836
+    second: Lembar Sprite UI Kristal Fantasi Gelap_142
+  - first:
+      213: 1128607606341301071
+    second: Lembar Sprite UI Kristal Fantasi Gelap_143
+  - first:
+      213: 1735431058578899825
+    second: Lembar Sprite UI Kristal Fantasi Gelap_144
+  - first:
+      213: 4377074419547765670
+    second: Lembar Sprite UI Kristal Fantasi Gelap_145
+  - first:
+      213: -2928798437838184555
+    second: Lembar Sprite UI Kristal Fantasi Gelap_146
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lembar Sprite UI Kristal Fantasi Gelap_5
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 790
+        width: 683
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32cce87d63019990800000000000000
+      internalID: -7381114545568431555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lembar Sprite UI Kristal Fantasi Gelap_22
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 873
+        width: 431
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cdc479d9e23bbc0800000000000000
+      internalID: -3768617208795833186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lembar Sprite UI Kristal Fantasi Gelap_92
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 152
+        width: 431
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98660a2223689010800000000000000
+      internalID: 1195814699451967646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lembar Sprite UI Kristal Fantasi Gelap_93
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 225
+        width: 444
+        height: 254
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297ccc760e868f770800000000000000
+      internalID: 8644774797761103762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lembar Sprite UI Kristal Fantasi Gelap_101
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 4
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84b803c998c854a0800000000000000
+      internalID: -6604308290811153265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8b3953e80e83be449818f7708adbceec
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Lembar Sprite UI Kristal Fantasi Gelap_0: -111383819902138230
+      Lembar Sprite UI Kristal Fantasi Gelap_1: 2211207186425673702
+      Lembar Sprite UI Kristal Fantasi Gelap_10: -548782602404289738
+      Lembar Sprite UI Kristal Fantasi Gelap_100: -93748633054663364
+      Lembar Sprite UI Kristal Fantasi Gelap_101: -6604308290811153265
+      Lembar Sprite UI Kristal Fantasi Gelap_102: -8761249339104890748
+      Lembar Sprite UI Kristal Fantasi Gelap_103: 1087893163647345702
+      Lembar Sprite UI Kristal Fantasi Gelap_104: -915074498638280026
+      Lembar Sprite UI Kristal Fantasi Gelap_105: 2383639528098806615
+      Lembar Sprite UI Kristal Fantasi Gelap_106: 3707784934823450868
+      Lembar Sprite UI Kristal Fantasi Gelap_107: 3335186837784475146
+      Lembar Sprite UI Kristal Fantasi Gelap_108: -274702590880921170
+      Lembar Sprite UI Kristal Fantasi Gelap_109: -8980669930346494338
+      Lembar Sprite UI Kristal Fantasi Gelap_11: 8920155039815884704
+      Lembar Sprite UI Kristal Fantasi Gelap_110: 259037552131997813
+      Lembar Sprite UI Kristal Fantasi Gelap_111: -8110024354811841157
+      Lembar Sprite UI Kristal Fantasi Gelap_112: 3709430725829048384
+      Lembar Sprite UI Kristal Fantasi Gelap_113: -8047007568390736625
+      Lembar Sprite UI Kristal Fantasi Gelap_114: 3781026561704590883
+      Lembar Sprite UI Kristal Fantasi Gelap_115: -8941287911582566796
+      Lembar Sprite UI Kristal Fantasi Gelap_116: -8431403175175906507
+      Lembar Sprite UI Kristal Fantasi Gelap_117: 7069089156578880109
+      Lembar Sprite UI Kristal Fantasi Gelap_118: 4513291820827115845
+      Lembar Sprite UI Kristal Fantasi Gelap_119: -5904112258300831285
+      Lembar Sprite UI Kristal Fantasi Gelap_12: 3757326958880049977
+      Lembar Sprite UI Kristal Fantasi Gelap_120: 4844511097117118145
+      Lembar Sprite UI Kristal Fantasi Gelap_121: -2013601424723456896
+      Lembar Sprite UI Kristal Fantasi Gelap_122: -9159433542966351403
+      Lembar Sprite UI Kristal Fantasi Gelap_123: 3530711210493488661
+      Lembar Sprite UI Kristal Fantasi Gelap_124: -721518969970440097
+      Lembar Sprite UI Kristal Fantasi Gelap_125: 6661601621560839585
+      Lembar Sprite UI Kristal Fantasi Gelap_126: 5723031323861866562
+      Lembar Sprite UI Kristal Fantasi Gelap_127: 1760740509285300793
+      Lembar Sprite UI Kristal Fantasi Gelap_128: 3395457286885965924
+      Lembar Sprite UI Kristal Fantasi Gelap_129: 3016665426587122199
+      Lembar Sprite UI Kristal Fantasi Gelap_13: 1837120663651982044
+      Lembar Sprite UI Kristal Fantasi Gelap_130: 662085412856464324
+      Lembar Sprite UI Kristal Fantasi Gelap_131: 7198620556539726021
+      Lembar Sprite UI Kristal Fantasi Gelap_132: 5925672869225551087
+      Lembar Sprite UI Kristal Fantasi Gelap_133: 6264567793191305598
+      Lembar Sprite UI Kristal Fantasi Gelap_134: 3045142836448008712
+      Lembar Sprite UI Kristal Fantasi Gelap_135: -7833483966344120628
+      Lembar Sprite UI Kristal Fantasi Gelap_136: -2623661321979110595
+      Lembar Sprite UI Kristal Fantasi Gelap_137: -9016039394525171842
+      Lembar Sprite UI Kristal Fantasi Gelap_138: 4035594988552495176
+      Lembar Sprite UI Kristal Fantasi Gelap_139: 1507628289311982964
+      Lembar Sprite UI Kristal Fantasi Gelap_14: 1052433108006788570
+      Lembar Sprite UI Kristal Fantasi Gelap_140: 5595048756386168363
+      Lembar Sprite UI Kristal Fantasi Gelap_141: 1929535170096729044
+      Lembar Sprite UI Kristal Fantasi Gelap_142: -7673919626253867836
+      Lembar Sprite UI Kristal Fantasi Gelap_143: 1128607606341301071
+      Lembar Sprite UI Kristal Fantasi Gelap_144: 1735431058578899825
+      Lembar Sprite UI Kristal Fantasi Gelap_145: 4377074419547765670
+      Lembar Sprite UI Kristal Fantasi Gelap_146: -2928798437838184555
+      Lembar Sprite UI Kristal Fantasi Gelap_15: -9111142230024010296
+      Lembar Sprite UI Kristal Fantasi Gelap_16: 4121691940096606773
+      Lembar Sprite UI Kristal Fantasi Gelap_17: 4483324745333721537
+      Lembar Sprite UI Kristal Fantasi Gelap_18: -9096242593864156835
+      Lembar Sprite UI Kristal Fantasi Gelap_19: -6065761076675829992
+      Lembar Sprite UI Kristal Fantasi Gelap_2: 1107743047144666156
+      Lembar Sprite UI Kristal Fantasi Gelap_20: -7125706815055083918
+      Lembar Sprite UI Kristal Fantasi Gelap_21: -5908246516678290734
+      Lembar Sprite UI Kristal Fantasi Gelap_22: -3768617208795833186
+      Lembar Sprite UI Kristal Fantasi Gelap_23: 2967506124027864288
+      Lembar Sprite UI Kristal Fantasi Gelap_24: -5591441222020297004
+      Lembar Sprite UI Kristal Fantasi Gelap_25: 2299438960251352515
+      Lembar Sprite UI Kristal Fantasi Gelap_26: -3322467000971995180
+      Lembar Sprite UI Kristal Fantasi Gelap_27: -4715026157910224323
+      Lembar Sprite UI Kristal Fantasi Gelap_28: 2999349523732843297
+      Lembar Sprite UI Kristal Fantasi Gelap_29: 1379561264769958611
+      Lembar Sprite UI Kristal Fantasi Gelap_3: -3418777510828307523
+      Lembar Sprite UI Kristal Fantasi Gelap_30: -2988152264614810948
+      Lembar Sprite UI Kristal Fantasi Gelap_31: 1859839134302398278
+      Lembar Sprite UI Kristal Fantasi Gelap_32: -4013463983751667003
+      Lembar Sprite UI Kristal Fantasi Gelap_33: 141758056399866516
+      Lembar Sprite UI Kristal Fantasi Gelap_34: 6345437664480100781
+      Lembar Sprite UI Kristal Fantasi Gelap_35: -4591388101305111522
+      Lembar Sprite UI Kristal Fantasi Gelap_36: 1589099618675632905
+      Lembar Sprite UI Kristal Fantasi Gelap_37: -6105360170262711286
+      Lembar Sprite UI Kristal Fantasi Gelap_38: -6373527317398673553
+      Lembar Sprite UI Kristal Fantasi Gelap_39: 5158381997630247193
+      Lembar Sprite UI Kristal Fantasi Gelap_4: 4332187339272027529
+      Lembar Sprite UI Kristal Fantasi Gelap_40: -89387170718964674
+      Lembar Sprite UI Kristal Fantasi Gelap_41: 3857781966853529740
+      Lembar Sprite UI Kristal Fantasi Gelap_42: -4127745922166710442
+      Lembar Sprite UI Kristal Fantasi Gelap_43: 3267373078789692526
+      Lembar Sprite UI Kristal Fantasi Gelap_44: 5424311780690866872
+      Lembar Sprite UI Kristal Fantasi Gelap_45: 856303458441914647
+      Lembar Sprite UI Kristal Fantasi Gelap_46: 4364702832900826486
+      Lembar Sprite UI Kristal Fantasi Gelap_47: 7881189500296327607
+      Lembar Sprite UI Kristal Fantasi Gelap_48: 6190112050328672638
+      Lembar Sprite UI Kristal Fantasi Gelap_49: 7067966534197356174
+      Lembar Sprite UI Kristal Fantasi Gelap_5: -7381114545568431555
+      Lembar Sprite UI Kristal Fantasi Gelap_50: 1246840126210316881
+      Lembar Sprite UI Kristal Fantasi Gelap_51: 3502648319030638460
+      Lembar Sprite UI Kristal Fantasi Gelap_52: -5638719292529397387
+      Lembar Sprite UI Kristal Fantasi Gelap_53: 4514222482856853075
+      Lembar Sprite UI Kristal Fantasi Gelap_54: 3108730004505218185
+      Lembar Sprite UI Kristal Fantasi Gelap_55: -5358773495318044956
+      Lembar Sprite UI Kristal Fantasi Gelap_56: 357744665430542667
+      Lembar Sprite UI Kristal Fantasi Gelap_57: 6887246280326099984
+      Lembar Sprite UI Kristal Fantasi Gelap_58: 3168058914608075834
+      Lembar Sprite UI Kristal Fantasi Gelap_59: 759160818057855989
+      Lembar Sprite UI Kristal Fantasi Gelap_6: -6485842750875387087
+      Lembar Sprite UI Kristal Fantasi Gelap_60: -5519350474698261307
+      Lembar Sprite UI Kristal Fantasi Gelap_61: -7958894324563486979
+      Lembar Sprite UI Kristal Fantasi Gelap_62: 1239815696188327079
+      Lembar Sprite UI Kristal Fantasi Gelap_63: 8629442821720592165
+      Lembar Sprite UI Kristal Fantasi Gelap_64: 4266512773914291880
+      Lembar Sprite UI Kristal Fantasi Gelap_65: 4193935005983038360
+      Lembar Sprite UI Kristal Fantasi Gelap_66: 3354735030765867133
+      Lembar Sprite UI Kristal Fantasi Gelap_67: 7345503782992522998
+      Lembar Sprite UI Kristal Fantasi Gelap_68: -3242997869358386993
+      Lembar Sprite UI Kristal Fantasi Gelap_69: -6570738064439315290
+      Lembar Sprite UI Kristal Fantasi Gelap_7: 8774202804293122615
+      Lembar Sprite UI Kristal Fantasi Gelap_70: -9188226287333201213
+      Lembar Sprite UI Kristal Fantasi Gelap_71: -7013135021832300803
+      Lembar Sprite UI Kristal Fantasi Gelap_72: 4172152723080302349
+      Lembar Sprite UI Kristal Fantasi Gelap_73: -5300005869418640337
+      Lembar Sprite UI Kristal Fantasi Gelap_74: -3531580858047415592
+      Lembar Sprite UI Kristal Fantasi Gelap_75: -6531704260631927620
+      Lembar Sprite UI Kristal Fantasi Gelap_76: 5163998975734305476
+      Lembar Sprite UI Kristal Fantasi Gelap_77: 6584640501465988497
+      Lembar Sprite UI Kristal Fantasi Gelap_78: 3258113384344916322
+      Lembar Sprite UI Kristal Fantasi Gelap_79: 4967450099908876524
+      Lembar Sprite UI Kristal Fantasi Gelap_8: 1203673296712238014
+      Lembar Sprite UI Kristal Fantasi Gelap_80: 6572713799280786701
+      Lembar Sprite UI Kristal Fantasi Gelap_81: -8963641664598149172
+      Lembar Sprite UI Kristal Fantasi Gelap_82: 3977412670062755876
+      Lembar Sprite UI Kristal Fantasi Gelap_83: -7433590255066804916
+      Lembar Sprite UI Kristal Fantasi Gelap_84: 3306495075567171049
+      Lembar Sprite UI Kristal Fantasi Gelap_85: -4335238368606338420
+      Lembar Sprite UI Kristal Fantasi Gelap_86: 8085466714395918821
+      Lembar Sprite UI Kristal Fantasi Gelap_87: -817097873647512880
+      Lembar Sprite UI Kristal Fantasi Gelap_88: 6304621477506898678
+      Lembar Sprite UI Kristal Fantasi Gelap_89: -1143618048209375431
+      Lembar Sprite UI Kristal Fantasi Gelap_9: 4472318560874778577
+      Lembar Sprite UI Kristal Fantasi Gelap_90: 7930557736083829350
+      Lembar Sprite UI Kristal Fantasi Gelap_91: -7225748322779997171
+      Lembar Sprite UI Kristal Fantasi Gelap_92: 1195814699451967646
+      Lembar Sprite UI Kristal Fantasi Gelap_93: 8644774797761103762
+      Lembar Sprite UI Kristal Fantasi Gelap_94: -1702590745825998319
+      Lembar Sprite UI Kristal Fantasi Gelap_95: 8674568827774933350
+      Lembar Sprite UI Kristal Fantasi Gelap_96: -6226058178539597659
+      Lembar Sprite UI Kristal Fantasi Gelap_97: -8629552762470252254
+      Lembar Sprite UI Kristal Fantasi Gelap_98: -5830310837485322831
+      Lembar Sprite UI Kristal Fantasi Gelap_99: -7450960777575412881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
